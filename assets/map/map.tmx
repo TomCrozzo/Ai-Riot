@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="17">
+ <imagelayer id="2" name="Camada de Imagens 1">
+  <image source="map.png" width="1600" height="1600"/>
+ </imagelayer>
+ <objectgroup id="3" name="obejtos">
+  <object id="2" x="625.333" y="495.333" width="157.333" height="60"/>
+  <object id="3" x="664.667" y="488" width="71.3333" height="73.3333"/>
+  <object id="7" x="862" y="488.667" width="75.3333" height="72"/>
+  <object id="8" x="487.333" y="666" width="73.3333" height="70.6667"/>
+  <object id="9" x="1046.67" y="622.667" width="56" height="154.667"/>
+  <object id="10" x="1038" y="666.667" width="74.6667" height="69.3333"/>
+  <object id="11" x="1038.67" y="862" width="74" height="74"/>
+  <object id="12" x="622.667" y="1046" width="158.667" height="60.6667"/>
+  <object id="13" x="664.667" y="1038.67" width="73.3333" height="73.3333"/>
+ </objectgroup>
+ <objectgroup id="4" name="Arena">
+  <object id="16" x="330.788" y="336.303" width="936.242" height="930.061">
+   <ellipse/>
+  </object>
+ </objectgroup>
+</map>
